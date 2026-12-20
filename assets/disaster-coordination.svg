@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" role="img" aria-labelledby="title desc">
+  <title id="title">Disaster coordination command map</title>
+  <desc id="desc">A map-style interface showing volunteers and emergency teams connected across affected areas.</desc>
+  <rect width="1200" height="700" fill="#1b2a24"/>
+  <g fill="none" stroke="#3c5147" stroke-width="3">
+    <path d="M0 170C180 110 290 230 460 150S760 90 900 190s220 70 300 20"/>
+    <path d="M0 390C130 300 260 460 430 350s270-70 430 40 260 20 340-30"/>
+    <path d="M120 700C180 520 310 610 420 470s260-210 390-70 190 230 390 160"/>
+  </g>
+  <g fill="#c9ff51">
+    <circle cx="240" cy="235" r="12"/><circle cx="520" cy="330" r="12"/><circle cx="790" cy="230" r="12"/><circle cx="930" cy="430" r="12"/>
+  </g>
+  <g fill="#f3f1eb" stroke="#f3f1eb" stroke-width="2">
+    <circle cx="240" cy="235" r="27" fill="none"/><circle cx="520" cy="330" r="27" fill="none"/><circle cx="790" cy="230" r="27" fill="none"/><circle cx="930" cy="430" r="27" fill="none"/>
+  </g>
+  <g stroke="#c9ff51" stroke-width="6" fill="none">
+    <path d="M240 235L520 330L790 230L930 430"/>
+  </g>
+  <g transform="translate(52 52)">
+    <rect width="342" height="112" rx="8" fill="#f3f1eb"/>
+    <rect x="20" y="20" width="14" height="14" rx="7" fill="#67a342"/>
+    <text x="48" y="34" fill="#19211d" font-family="Arial, sans-serif" font-size="20" font-weight="700">Coordination active</text>
+    <text x="20" y="78" fill="#687068" font-family="Arial, sans-serif" font-size="16">4 zones · 18 volunteers · 6 teams</text>
+  </g>
+  <g transform="translate(760 520)">
+    <rect width="370" height="118" rx="8" fill="#f3f1eb"/>
+    <text x="24" y="38" fill="#687068" font-family="Arial, sans-serif" font-size="16">Response status</text>
+    <text x="24" y="78" fill="#19211d" font-family="Arial, sans-serif" font-size="32" font-weight="700">Operational</text>
+  </g>
+</svg>
